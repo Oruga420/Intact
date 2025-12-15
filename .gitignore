@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.log
+*.cache
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+.DS_Store
